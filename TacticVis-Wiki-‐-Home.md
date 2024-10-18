@@ -6,6 +6,6 @@ Depending on whether you are a user or maintainer, the following sections might 
 
 # I am a maintainer
 
-Requirements are documented in the Software Requirements Specification.
+Requirements are documented in the [[Software Requirements Specification]].
 
 The architecture and design of the tool is documented in the Software Design Document.
