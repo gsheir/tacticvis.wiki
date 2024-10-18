@@ -1,14 +1,20 @@
 # Introduction
 
-TacticVis is a 
+TacticVis (the product) is a analytics and visualisation tool for professional football matches, which allows users to understand the tactics used during games and assess the suitability of tactics for future games.
 
-This document details the goals, audience and requirements for the product.
+This document details the purpose, features, behaviour, operating constraints and external interaction of the product.
 
 ## Product scope
 
-TacticVis
+The product provides analysis of historical games for professional football teams, and provides assessments for the suitability of tactics for future games. 
+
+The product is restricted to professional football matches where data is made freely available by Hudl Statsbomb. It is a decision support tool and users should use their personal judgement before using the insights from the product to make sporting decisions.
 
 ## Product value
+
+The product allows users to objectively measure and assess the effectiveness of a given set of tactics, which is a task that is otherwise subjective and highly dependent on the user's tactical understanding, skill and experience. 
+
+The product collates historical data to form an overall view of the tactics employed by teams. Obtaining such historical understanding typically requires years of observation and manual data gathering. This product allows users to reduce the time and manual effort required to achieve the same level of understanding.
 
 ## Intended audience
 
