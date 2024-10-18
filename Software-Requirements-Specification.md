@@ -28,6 +28,9 @@ The secondary audience is anyone who has an interest in football tactics and how
 
 
 # Functional requirements
+
+_Draft below - reformat_
+
 I have an environment to see what happened in a match without losing fidelity
 
 I can play with match stats to create visualisations that are useful for me to understand the game
