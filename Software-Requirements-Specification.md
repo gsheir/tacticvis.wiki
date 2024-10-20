@@ -29,6 +29,30 @@ The secondary audience is anyone who has an interest in football tactics and how
 
 # Functional requirements
 
+## Match detail page
+
+### Match overview section
+
+The match detail page shall display a match overview section, showing key information from the match.
+
+The match overview section shall display 
+- The score at full time 
+- The goalscorers for each team
+- The time which the goals were scored, as minutes of play
+- The yellow and red cards that were issued for each team
+- The players that were issued a card for each team
+- The time which the players were issued a card for each team
+- The expected goals (xG) metric for each team
+- The number of shots for each team
+- The number of shots on target for each team
+- The amount of possession for each team
+
+### Match tactics section
+
+The match detail page shall display a match tactics section, showing detailed tactics information from the match.
+
+
+
 _Draft below - reformat_
 
 I have an environment to see what happened in a match without losing fidelity
